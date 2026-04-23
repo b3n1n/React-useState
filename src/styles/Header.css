@@ -1,0 +1,48 @@
+.header {
+    display: flex;
+    max-width: 90%;
+    font-size: 2.3rem;
+    place-items: center;
+    max-height: 63px;
+}
+
+.header-left {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+    color: white;
+    img {
+        width: 100px;
+    }
+}
+
+.header-right {
+    margin-left: auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    max-height: 108px;
+    span {
+        padding-top: 10px;
+    }
+    button { 
+        background-color: transparent;
+        color: white;
+        height: 60px;
+        border-radius: 30px;
+    }
+    input {
+        height: 43px;
+        width: 200px;
+        background-color: rgba(117, 115, 115, 0.594);
+        border: 0px;
+    }
+}
+
+.header-right_column { 
+    display: flex;
+    flex-direction: column;
+    max-width: 200px;
+    color: white;
+    overflow: hidden;
+}
